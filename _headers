@@ -1,0 +1,8 @@
+/index.html
+  Cache-Control: no-cache
+/sw.js
+  Cache-Control: no-cache
+/manifest.webmanifest
+  Content-Type: application/manifest+json
+/maali-reminders.ics
+  Content-Type: text/calendar; charset=utf-8
