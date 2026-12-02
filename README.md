@@ -1,4 +1,4 @@
-# مالي (Maali) — Personal Finance PWA
+# مالي (Maali) — Personal Finance PWA · v1.1
 
 Arabic (RTL), mobile-first personal-finance app for Egyptian users. It works offline first and syncs to the cloud. It supports multiple users with fully separate data and one admin who manages accounts.
 
@@ -11,6 +11,10 @@ Arabic (RTL), mobile-first personal-finance app for Egyptian users. It works off
 5. **iPhone:** Safari → Share → **Add to Home Screen**.
 
 > If you change the app icon or name in لوحة المدير, delete the app from the iPhone home screen and add it again.
+
+## v1.1
+- **Built-in owner account:** `ahmedelwaraky` (admin). The password lives in `api/data.js` as a scrypt hash only. It is applied once: the first login creates the account, or resets it if it already exists. Change the password from the app afterwards.
+- **Logo and app name in Settings** (admins): pick one of 10 ready-made logos or upload a photo.
 
 ## Structure
 ```
