@@ -1,6 +1,6 @@
 // مالي service worker — network-first, cache fallback, never caches /api/
 const CACHE = 'maali-v1.1';
-const CORE = ['/', '/index.html', '/js/util.js', '/js/store.js', '/js/logic.js', '/js/ui.js', '/js/pages.js', '/js/main.js', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-180.png', '/icons/icon-512.png'];
+const CORE = ['/', '/index.html', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-180.png', '/icons/icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).catch(() => {}).then(() => self.skipWaiting()));
 });
